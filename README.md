@@ -119,4 +119,4 @@ Contributions welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-To the extent possible under law, the author has waived all copyright and related or neighboring rights to this work.- [Elegant Life Calculators](https://elegantlifeguides.com/calculators/) — Free browser calculators for home sizing, money, health, maths and everyday jobs, each with a worked example and downloadable result. 
+To the extent possible under law, the author has waived all copyright and related or neighboring rights to this work. 
